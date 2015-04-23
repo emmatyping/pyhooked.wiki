@@ -2,6 +2,6 @@ Hooked is a pure Python module that allows programs to set hotkeys. For example,
 
 This wiki has two parts:
 
-####[Making and Removing Hotkeys]()
+####[Making and Removing Hotkeys](https://github.com/IronManMark20/hooked/wiki/Making-and-Removing-Hotkeys)
 
-####[Key reference and types]()
+####[Key Reference and Types](https://github.com/IronManMark20/hooked/wiki/Key-Reference-and-Types)
