@@ -25,3 +25,5 @@ This is the least intuitive of the "hotkey" modules, but the most interesting. I
 This is rather simple. It acts much like  any other keyboard button. The names are:
 `"LMouse","RMouse","MMouse","Wheel"`
 The naming conventions are the same for R and L, M is middle (often the scroll wheel clicking). "Wheel" is scrolling the scroll wheel.
+
+That is it! How about learning adding and removing [hotkeys](https://github.com/IronManMark20/hooked/wiki/Making-and-Removing-Hotkeys)
