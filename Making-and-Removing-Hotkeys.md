@@ -17,5 +17,5 @@ Removing hotkeys is as easy as adding them. Any of the following will remove the
 hk.RemHotKey(1) #this removes the second hotkey (we start counting at 0 of course)
 hk.RemHotKey(foo) #this removes based on the function
 hk.RemHotKey(['LCtrl', [345,749], "Wheel"]) #or, of course, remove based on the key list.
-
+</pre>
 That is it! You now know how to make functions work. How about learning the [keys](https://github.com/IronManMark20/hooked/wiki/Key-Reference-and-Types)?
